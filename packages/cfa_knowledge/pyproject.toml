@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfa-journey-knowledge"
+version = "0.1.0"
+description = "CFA Journey experimental SDK scaffold: cfa_knowledge"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cfa_knowledge = ["py.typed", "data/*.json"]

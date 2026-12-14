@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "revision": "r1-proposed",
+  "scope": {
+    "scope_id": "VS001",
+    "mode": "synthetic_prototype_then_qualified_pilot",
+    "symbols": [
+      "financial_core.math.returns.holding_period_return",
+      "financial_core.math.tvm.present_value"
+    ],
+    "candidate_modules": [
+      "CFA-L1-D01-M01",
+      "CFA-L1-D01-M04"
+    ],
+    "candidate_los": {
+      "CFA-L1-D01-M01": [
+        "CFA-L1-2027-D01-M01-LOS01",
+        "CFA-L1-2027-D01-M01-LOS02"
+      ],
+      "CFA-L1-D01-M04": [
+        "CFA-L1-2027-D01-M04-LOS01",
+        "CFA-L1-2027-D01-M04-LOS02",
+        "CFA-L1-2027-D01-M04-LOS03"
+      ]
+    },
+    "review_required": true,
+    "excluded": [
+      "real_return",
+      "future_value",
+      "npv",
+      "solve_yield",
+      "annuity_payment",
+      "full module coverage",
+      "full CFA Level I mock",
+      "production Django/React",
+      "personal mastery attestation"
+    ],
+    "historical_ticket": "PKD-L1-004",
+    "historical_ticket_full_scope": "D01-M01 à M04; les deux primitives ne suffisent pas à le clôturer",
+    "pilot_release_allowed": false
+  },
+  "approval_status": "proposed",
+  "implementation_status": "not_implemented",
+  "release_allowed": false,
+  "symbols": [
+    {
+      "name": "financial_core.math.returns.holding_period_return",
+      "signature": "(initial_price: float, final_price: float, income: float) -> float",
+      "domain": "finite int/float excluding bool; initial_price > 0, final_price >= 0; signed income, same unit",
+      "output": "finite decimal rate, not annualized",
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-12
+    },
+    {
+      "name": "financial_core.math.tvm.present_value",
+      "signature": "(cashflows: Sequence[float], rate: float) -> float",
+      "domain": "nonempty sequence of finite int/float excluding bool, explicit t=0, periodic rate > -1",
+      "output": "finite float in cashflow unit",
+      "relative_tolerance": 1e-12,
+      "absolute_tolerance": 1e-09
+    }
+  ],
+  "proposed_errors": [
+    "InputValidationError",
+    "DomainError",
+    "NumericalError"
+  ],
+  "oracle": {
+    "hpr": "3/20",
+    "pv_exact_rational": "2757500/2809",
+    "pv_float": 981.6660733357066,
+    "scope": "independent_arithmetic_only"
+  }
+}

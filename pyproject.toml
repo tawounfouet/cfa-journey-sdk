@@ -1,0 +1,20 @@
+[project]
+name = "cfa-journey-workspace"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+cfa-journey-financial-core = { workspace = true }
+cfa-journey-level1 = { workspace = true }
+cfa-journey-knowledge = { workspace = true }
+cfa-journey-assessment = { workspace = true }
+cfa-journey-learning = { workspace = true }
+cfa-journey-level2 = { workspace = true }
+cfa-journey-level3 = { workspace = true }

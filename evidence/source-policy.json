@@ -1,0 +1,17 @@
+{
+  "track": "experimental",
+  "status": "proposed",
+  "allowed": [
+    "original synthetic fixtures",
+    "independent reference code",
+    "internal technical metadata"
+  ],
+  "blocked": [
+    "official protected curriculum content",
+    "unreviewed legacy binaries",
+    "personal assessment data"
+  ],
+  "release_allowed": false,
+  "mastery_attested": false,
+  "note": "SDK-002 approval remains open."
+}

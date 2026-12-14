@@ -1,0 +1,943 @@
+{
+  "status": "planned",
+  "tickets": [
+    {
+      "ticket_id": "PKD-L1-001",
+      "phase": "W0",
+      "title": "Inventorier et figer les sources 2027",
+      "dependencies": [
+        "SDK-002"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-002",
+      "phase": "W0",
+      "title": "Récupérer les ZIP/dépôts et licences historiques",
+      "dependencies": [
+        "SDK-002"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-003",
+      "phase": "W1",
+      "title": "Créer monorepo, CI et contrats numériques",
+      "dependencies": [
+        "PKD-L1-001",
+        "SDK-003",
+        "SDK-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-004",
+      "phase": "W2",
+      "title": "Vertical slice D01-M01 à M04 : rendements et TVM",
+      "dependencies": [
+        "PKD-L1-003",
+        "SDK-008"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-005",
+      "phase": "W3",
+      "title": "D01-M05 à M11 : statistique, risque, simulation",
+      "dependencies": [
+        "PKD-L1-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-006",
+      "phase": "W3",
+      "title": "D02 : économie et FX",
+      "dependencies": [
+        "PKD-L1-003",
+        "PKD-L1-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-007",
+      "phase": "W3",
+      "title": "D03 : FSA et adaptateur comptable",
+      "dependencies": [
+        "PKD-L1-002",
+        "PKD-L1-003"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-008",
+      "phase": "W3",
+      "title": "D04 : corporate finance",
+      "dependencies": [
+        "PKD-L1-004",
+        "PKD-L1-007"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-009",
+      "phase": "W3",
+      "title": "D05 : equities",
+      "dependencies": [
+        "PKD-L1-008"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-010",
+      "phase": "W3",
+      "title": "D06 : fixed income",
+      "dependencies": [
+        "PKD-L1-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-011",
+      "phase": "W3",
+      "title": "D07 : dérivés",
+      "dependencies": [
+        "PKD-L1-010"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-012",
+      "phase": "W3",
+      "title": "D08 : alternatives",
+      "dependencies": [
+        "PKD-L1-004",
+        "PKD-L1-008"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-013",
+      "phase": "W3",
+      "title": "D09 : portefeuille",
+      "dependencies": [
+        "PKD-L1-005",
+        "PKD-L1-009",
+        "PKD-L1-010"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-014",
+      "phase": "W3",
+      "title": "D10 : casebook éthique transversal",
+      "dependencies": [
+        "PKD-L1-001",
+        "PKD-L1-003"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-015",
+      "phase": "W4",
+      "title": "Importer graphe, catalogue et provenance",
+      "dependencies": [
+        "PKD-L1-003",
+        "SDK-007"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-016",
+      "phase": "W4",
+      "title": "Moteur QCM et runtime",
+      "dependencies": [
+        "PKD-L1-015"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-017",
+      "phase": "W4",
+      "title": "Planification et preuves de maîtrise",
+      "dependencies": [
+        "PKD-L1-015",
+        "PKD-L1-016"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-018",
+      "phase": "W4",
+      "title": "Pipeline errata et blocages de publication",
+      "dependencies": [
+        "PKD-L1-001",
+        "PKD-L1-015"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-019",
+      "phase": "W4",
+      "title": "Adapter Django/DRF et React",
+      "dependencies": [
+        "PKD-L1-015",
+        "PKD-L1-016",
+        "PKD-L1-017",
+        "PKD-L1-018",
+        "SDK-010"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L1-020",
+      "phase": "W4",
+      "title": "Qualifier release interne et migration L2",
+      "dependencies": [
+        "PKD-L1-005",
+        "PKD-L1-006",
+        "PKD-L1-007",
+        "PKD-L1-008",
+        "PKD-L1-009",
+        "PKD-L1-010",
+        "PKD-L1-011",
+        "PKD-L1-012",
+        "PKD-L1-013",
+        "PKD-L1-014",
+        "PKD-L1-019",
+        "SDK-009"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-001",
+      "phase": "W0",
+      "title": "Figer sources et qualifier les errata L2",
+      "dependencies": [
+        "SDK-002"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-002",
+      "phase": "W0",
+      "title": "Inventorier packages legacy et établir compatibilité L1",
+      "dependencies": [
+        "PKD-L1-002"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-003",
+      "phase": "W5",
+      "title": "Stabiliser financial_core et contracts L1",
+      "dependencies": [
+        "PKD-L2-002",
+        "PKD-L1-004",
+        "PKD-L1-005"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-004",
+      "phase": "W5",
+      "title": "Créer adaptateur cfa_level2 et imports de curriculum",
+      "dependencies": [
+        "PKD-L2-001",
+        "PKD-L2-003",
+        "PKD-L1-015"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-005",
+      "phase": "W5",
+      "title": "Vertical slice OLS et diagnostics",
+      "dependencies": [
+        "PKD-L2-003",
+        "PKD-L2-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-006",
+      "phase": "W5",
+      "title": "Séries temporelles et pipeline sans fuite",
+      "dependencies": [
+        "PKD-L2-005"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-007",
+      "phase": "W5",
+      "title": "ML et Big Data",
+      "dependencies": [
+        "PKD-L2-005",
+        "PKD-L2-006"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-008",
+      "phase": "W5",
+      "title": "Economics et FX avancé",
+      "dependencies": [
+        "PKD-L2-003",
+        "PKD-L2-004",
+        "PKD-L1-006"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-009",
+      "phase": "W5",
+      "title": "FSA avancée et adaptateurs comptables",
+      "dependencies": [
+        "PKD-L2-003",
+        "PKD-L2-004",
+        "PKD-L1-007"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-010",
+      "phase": "W5",
+      "title": "Corporate Finance",
+      "dependencies": [
+        "PKD-L2-009",
+        "PKD-L1-008"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-011",
+      "phase": "W5",
+      "title": "Equity valuation",
+      "dependencies": [
+        "PKD-L2-009",
+        "PKD-L2-010",
+        "PKD-L1-009"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-012",
+      "phase": "W5",
+      "title": "Courbes de taux et arbres",
+      "dependencies": [
+        "PKD-L2-003",
+        "PKD-L2-004",
+        "PKD-L1-010"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-013",
+      "phase": "W5",
+      "title": "Crédit et CDS",
+      "dependencies": [
+        "PKD-L2-012"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-014",
+      "phase": "W5",
+      "title": "Dérivés avancés",
+      "dependencies": [
+        "PKD-L2-012",
+        "PKD-L1-011"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-015",
+      "phase": "W5",
+      "title": "Investissements alternatifs",
+      "dependencies": [
+        "PKD-L2-011",
+        "PKD-L2-014",
+        "PKD-L1-012"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-016",
+      "phase": "W5",
+      "title": "Portfolio et risque",
+      "dependencies": [
+        "PKD-L2-005",
+        "PKD-L2-012",
+        "PKD-L1-013"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-017",
+      "phase": "W5",
+      "title": "Backtesting walk-forward",
+      "dependencies": [
+        "PKD-L2-006",
+        "PKD-L2-016"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-018",
+      "phase": "W5",
+      "title": "Ethics et contrôle qualité",
+      "dependencies": [
+        "PKD-L2-001",
+        "PKD-L2-004",
+        "PKD-L1-014",
+        "PKD-L1-018"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-019",
+      "phase": "W5",
+      "title": "Vignettes, learning et intégration notebooks/API",
+      "dependencies": [
+        "PKD-L2-007",
+        "PKD-L2-008",
+        "PKD-L2-011",
+        "PKD-L2-013",
+        "PKD-L2-014",
+        "PKD-L2-015",
+        "PKD-L2-017",
+        "PKD-L2-018",
+        "PKD-L1-016",
+        "PKD-L1-017"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L2-020",
+      "phase": "W5",
+      "title": "Release qualifiée et contrat d’extension L3",
+      "dependencies": [
+        "PKD-L2-019",
+        "PKD-L1-020"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-001",
+      "phase": "W0",
+      "title": "Figer les sources et réconcilier les errata",
+      "dependencies": [
+        "SDK-002"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-002",
+      "phase": "W6",
+      "title": "Auditer noyau et packages L1/L2",
+      "dependencies": [
+        "PKD-L3-001",
+        "PKD-L2-020"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-003",
+      "phase": "W6",
+      "title": "Créer cfa_level3 et projections",
+      "dependencies": [
+        "PKD-L3-001",
+        "PKD-L3-002",
+        "PKD-L2-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-004",
+      "phase": "W6",
+      "title": "Contrats Allocation et données",
+      "dependencies": [
+        "PKD-L3-003",
+        "PKD-L2-016"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-005",
+      "phase": "W6",
+      "title": "Vertical slice Atlas Pension",
+      "dependencies": [
+        "PKD-L3-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-006",
+      "phase": "W6",
+      "title": "Attribution de performance",
+      "dependencies": [
+        "PKD-L3-003",
+        "PKD-L2-016"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-007",
+      "phase": "W6",
+      "title": "Construction de portefeuille et ALM",
+      "dependencies": [
+        "PKD-L3-005"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-008",
+      "phase": "W6",
+      "title": "Dérivés et FX",
+      "dependencies": [
+        "PKD-L3-007",
+        "PKD-L2-014"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-009",
+      "phase": "W6",
+      "title": "Transaction costs et exécution",
+      "dependencies": [
+        "PKD-L3-007"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-010",
+      "phase": "W6",
+      "title": "Ethics et GIPS casebooks",
+      "dependencies": [
+        "PKD-L3-001",
+        "PKD-L3-003",
+        "PKD-L2-018"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-011",
+      "phase": "W7",
+      "title": "Portfolio Management - index/actif",
+      "dependencies": [
+        "PKD-L3-005",
+        "PKD-L3-006",
+        "PKD-L3-009"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-012",
+      "phase": "W7",
+      "title": "Portfolio Management - LDI et crédit",
+      "dependencies": [
+        "PKD-L3-007",
+        "PKD-L3-008",
+        "PKD-L2-013"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-013",
+      "phase": "W7",
+      "title": "Private Markets - fonds et waterfall",
+      "dependencies": [
+        "PKD-L3-003"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-014",
+      "phase": "W7",
+      "title": "Private Markets - equity/debt/real assets",
+      "dependencies": [
+        "PKD-L3-013",
+        "PKD-L3-007",
+        "PKD-L2-015"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-015",
+      "phase": "W7",
+      "title": "Private Wealth - objectifs et fiscalité fictive",
+      "dependencies": [
+        "PKD-L3-005"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-016",
+      "phase": "W7",
+      "title": "Private Wealth - gouvernance et transmission",
+      "dependencies": [
+        "PKD-L3-015",
+        "PKD-L3-010"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-017",
+      "phase": "W8",
+      "title": "Assessment Engine - réponses construites",
+      "dependencies": [
+        "PKD-L3-003",
+        "PKD-L3-010",
+        "PKD-L2-019"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-018",
+      "phase": "W8",
+      "title": "Notebooks et laboratoires quatre périmètres",
+      "dependencies": [
+        "PKD-L3-005",
+        "PKD-L3-006",
+        "PKD-L3-008",
+        "PKD-L3-011",
+        "PKD-L3-012",
+        "PKD-L3-014",
+        "PKD-L3-016",
+        "PKD-L3-017"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-019",
+      "phase": "W8",
+      "title": "Qualité, intégration et API",
+      "dependencies": [
+        "PKD-L3-018",
+        "SDK-011"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "PKD-L3-020",
+      "phase": "W8",
+      "title": "Release SDK et qualification",
+      "dependencies": [
+        "PKD-L3-019",
+        "SDK-012"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-001",
+      "phase": "W0",
+      "title": "Formaliser les 12 ADR et leur approbation par périmètre",
+      "dependencies": [],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-002",
+      "phase": "W0",
+      "title": "Définir la politique sources, licences et provenance",
+      "dependencies": [],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-003",
+      "phase": "W1",
+      "title": "Créer le scaffold synthétique et la CI minimale",
+      "dependencies": [
+        "SDK-001",
+        "SDK-002"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-004",
+      "phase": "W1",
+      "title": "Normaliser les contrats numériques et les deux symboles VS001",
+      "dependencies": [
+        "SDK-001"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-005",
+      "phase": "W2",
+      "title": "Reconstruire la campagne de référence L1",
+      "dependencies": [
+        "SDK-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-006",
+      "phase": "W2",
+      "title": "Implémenter les deux primitives de VS001 en mode expérimental",
+      "dependencies": [
+        "SDK-003",
+        "SDK-004"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-007",
+      "phase": "W2",
+      "title": "Construire le flux synthétique connaissance, tentative et remédiation",
+      "dependencies": [
+        "SDK-006"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-008",
+      "phase": "W2",
+      "title": "Exécuter VS001 de bout en bout sur installation isolée",
+      "dependencies": [
+        "SDK-005",
+        "SDK-007"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-009",
+      "phase": "W2",
+      "title": "Qualifier un pilote limité VS001 si les sources sont disponibles",
+      "dependencies": [
+        "SDK-008",
+        "PKD-L1-001"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-010",
+      "phase": "W4",
+      "title": "Sécuriser les tentatives et la composition applicative L1",
+      "dependencies": [
+        "SDK-007",
+        "PKD-L1-016",
+        "PKD-L1-017",
+        "PKD-L1-018"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-011",
+      "phase": "W8",
+      "title": "Recette des projections, barèmes et accès L3",
+      "dependencies": [
+        "PKD-L3-017",
+        "PKD-L3-018",
+        "PKD-L2-019"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-012",
+      "phase": "W8",
+      "title": "Préparer dossier de promotion SDK et rollback",
+      "dependencies": [
+        "PKD-L3-019",
+        "PKD-L2-020"
+      ],
+      "status": "planned_not_executed"
+    },
+    {
+      "ticket_id": "SDK-013",
+      "phase": "W8",
+      "title": "Activer gouvernance post-release",
+      "dependencies": [
+        "PKD-L3-020"
+      ],
+      "status": "planned_not_executed"
+    }
+  ],
+  "dependency_metrics": {
+    "historical_edges": 110,
+    "added_edges": 59,
+    "total_edges": 169,
+    "topological_layers": 28,
+    "longest_dependency_chain_by_edges": [
+      "SDK-001",
+      "SDK-003",
+      "SDK-006",
+      "SDK-007",
+      "SDK-008",
+      "PKD-L1-004",
+      "PKD-L1-005",
+      "PKD-L2-003",
+      "PKD-L2-004",
+      "PKD-L2-009",
+      "PKD-L2-010",
+      "PKD-L2-011",
+      "PKD-L2-015",
+      "PKD-L2-019",
+      "PKD-L2-020",
+      "PKD-L3-002",
+      "PKD-L3-003",
+      "PKD-L3-004",
+      "PKD-L3-005",
+      "PKD-L3-007",
+      "PKD-L3-009",
+      "PKD-L3-011",
+      "PKD-L3-018",
+      "SDK-011",
+      "PKD-L3-019",
+      "SDK-012",
+      "PKD-L3-020",
+      "SDK-013"
+    ],
+    "layer_by_ticket": {
+      "SDK-002": 0,
+      "SDK-001": 0,
+      "PKD-L1-001": 1,
+      "PKD-L1-002": 1,
+      "PKD-L2-001": 1,
+      "PKD-L3-001": 1,
+      "SDK-003": 1,
+      "SDK-004": 1,
+      "PKD-L2-002": 2,
+      "PKD-L1-003": 2,
+      "SDK-005": 2,
+      "SDK-006": 2,
+      "PKD-L1-007": 3,
+      "PKD-L1-014": 3,
+      "SDK-007": 3,
+      "PKD-L1-015": 4,
+      "SDK-008": 4,
+      "PKD-L1-016": 5,
+      "PKD-L1-018": 5,
+      "PKD-L1-004": 5,
+      "SDK-009": 5,
+      "PKD-L1-017": 6,
+      "PKD-L1-005": 6,
+      "PKD-L1-006": 6,
+      "PKD-L1-008": 6,
+      "PKD-L1-010": 6,
+      "SDK-010": 7,
+      "PKD-L2-003": 7,
+      "PKD-L1-009": 7,
+      "PKD-L1-012": 7,
+      "PKD-L1-011": 7,
+      "PKD-L1-019": 8,
+      "PKD-L2-004": 8,
+      "PKD-L1-013": 8,
+      "PKD-L2-005": 9,
+      "PKD-L2-008": 9,
+      "PKD-L2-009": 9,
+      "PKD-L2-012": 9,
+      "PKD-L2-018": 9,
+      "PKD-L1-020": 9,
+      "PKD-L2-006": 10,
+      "PKD-L2-010": 10,
+      "PKD-L2-013": 10,
+      "PKD-L2-014": 10,
+      "PKD-L2-016": 10,
+      "PKD-L2-007": 11,
+      "PKD-L2-011": 11,
+      "PKD-L2-017": 11,
+      "PKD-L2-015": 12,
+      "PKD-L2-019": 13,
+      "PKD-L2-020": 14,
+      "PKD-L3-002": 15,
+      "PKD-L3-003": 16,
+      "PKD-L3-004": 17,
+      "PKD-L3-006": 17,
+      "PKD-L3-010": 17,
+      "PKD-L3-013": 17,
+      "PKD-L3-005": 18,
+      "PKD-L3-017": 18,
+      "PKD-L3-007": 19,
+      "PKD-L3-015": 19,
+      "PKD-L3-008": 20,
+      "PKD-L3-009": 20,
+      "PKD-L3-014": 20,
+      "PKD-L3-016": 20,
+      "PKD-L3-012": 21,
+      "PKD-L3-011": 21,
+      "PKD-L3-018": 22,
+      "SDK-011": 23,
+      "PKD-L3-019": 24,
+      "SDK-012": 25,
+      "PKD-L3-020": 26,
+      "SDK-013": 27
+    },
+    "one_valid_order": [
+      "SDK-002",
+      "SDK-001",
+      "PKD-L1-001",
+      "PKD-L1-002",
+      "PKD-L2-001",
+      "PKD-L3-001",
+      "SDK-003",
+      "SDK-004",
+      "PKD-L2-002",
+      "PKD-L1-003",
+      "SDK-005",
+      "SDK-006",
+      "PKD-L1-007",
+      "PKD-L1-014",
+      "SDK-007",
+      "PKD-L1-015",
+      "SDK-008",
+      "PKD-L1-016",
+      "PKD-L1-018",
+      "PKD-L1-004",
+      "SDK-009",
+      "PKD-L1-017",
+      "PKD-L1-005",
+      "PKD-L1-006",
+      "PKD-L1-008",
+      "PKD-L1-010",
+      "SDK-010",
+      "PKD-L2-003",
+      "PKD-L1-009",
+      "PKD-L1-012",
+      "PKD-L1-011",
+      "PKD-L1-019",
+      "PKD-L2-004",
+      "PKD-L1-013",
+      "PKD-L2-005",
+      "PKD-L2-008",
+      "PKD-L2-009",
+      "PKD-L2-012",
+      "PKD-L2-018",
+      "PKD-L1-020",
+      "PKD-L2-006",
+      "PKD-L2-010",
+      "PKD-L2-013",
+      "PKD-L2-014",
+      "PKD-L2-016",
+      "PKD-L2-007",
+      "PKD-L2-011",
+      "PKD-L2-017",
+      "PKD-L2-015",
+      "PKD-L2-019",
+      "PKD-L2-020",
+      "PKD-L3-002",
+      "PKD-L3-003",
+      "PKD-L3-004",
+      "PKD-L3-006",
+      "PKD-L3-010",
+      "PKD-L3-013",
+      "PKD-L3-005",
+      "PKD-L3-017",
+      "PKD-L3-007",
+      "PKD-L3-015",
+      "PKD-L3-008",
+      "PKD-L3-009",
+      "PKD-L3-014",
+      "PKD-L3-016",
+      "PKD-L3-012",
+      "PKD-L3-011",
+      "PKD-L3-018",
+      "SDK-011",
+      "PKD-L3-019",
+      "SDK-012",
+      "PKD-L3-020",
+      "SDK-013"
+    ]
+  },
+  "note": "Derived index only; authoritative roadmap remains external; no tickets closed."
+}

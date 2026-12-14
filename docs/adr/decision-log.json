@@ -1,0 +1,77 @@
+{
+  "decisions": [
+    {
+      "id": "ADR-001",
+      "title": "Monorepo modulaire et sept frontières",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-002",
+      "title": "Noyau financier indépendant et propriété des primitives",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-003",
+      "title": "Séparation imports, graphes pédagogiques et spécialisations",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-004",
+      "title": "Contrats numériques, unités, erreurs et résultats",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-005",
+      "title": "Persistance PostgreSQL et snapshots JSON immuables",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-006",
+      "title": "Curriculum canonique et projections générées",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-007",
+      "title": "API canonique /api/v1 et ports injectés",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-008",
+      "title": "Packaging, workspace, dépendances ciblées et baseline Python",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-009",
+      "title": "Revue humaine des mappings, essays et décisions",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-010",
+      "title": "Versionnement séparé du code, curriculum et preuves",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-011",
+      "title": "Migration legacy sur preuve et PyAccountingKit externe",
+      "status": "proposed",
+      "approver": null
+    },
+    {
+      "id": "ADR-012",
+      "title": "Release par périmètre et gates G0-G6",
+      "status": "proposed",
+      "approver": null
+    }
+  ],
+  "note": "No ADR accepted; exploratory scaffold only."
+}

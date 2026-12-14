@@ -1,0 +1,1346 @@
+{
+  "planned_cases": [
+    {
+      "id": "VS001-T01",
+      "family": "reference",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006",
+        "SDK-008"
+      ],
+      "acceptance_ids": [
+        "AC04",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T02",
+      "family": "reference",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006",
+        "SDK-008"
+      ],
+      "acceptance_ids": [
+        "AC04",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T03",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T04",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T05",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T06",
+      "family": "property",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T07",
+      "family": "negative",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T08",
+      "family": "negative",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T09",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T10",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T11",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T12",
+      "family": "unit",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T13",
+      "family": "property",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC04",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T14",
+      "family": "property",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T15",
+      "family": "property",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T16",
+      "family": "negative",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T17",
+      "family": "negative",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T18",
+      "family": "negative",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-004",
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC07"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T19",
+      "family": "contract",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-004",
+        "SDK-006"
+      ],
+      "acceptance_ids": [
+        "AC04",
+        "AC05",
+        "AC06"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T20",
+      "family": "architecture",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-003",
+        "SDK-008"
+      ],
+      "acceptance_ids": [
+        "AC03",
+        "AC17"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T21",
+      "family": "knowledge",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC16"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T22",
+      "family": "knowledge",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC16"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T23",
+      "family": "scope",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007",
+        "SDK-009"
+      ],
+      "acceptance_ids": [
+        "AC12",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T24",
+      "family": "notebook",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-008"
+      ],
+      "acceptance_ids": [
+        "AC08",
+        "AC18"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T25",
+      "family": "integration",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007",
+        "SDK-008"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC18"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T26",
+      "family": "assessment",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007"
+      ],
+      "acceptance_ids": [
+        "AC12",
+        "AC13",
+        "AC15"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T27",
+      "family": "assessment",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007"
+      ],
+      "acceptance_ids": [
+        "AC15"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T28",
+      "family": "learning",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007"
+      ],
+      "acceptance_ids": [
+        "AC15",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T29",
+      "family": "learning",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007",
+        "SDK-009"
+      ],
+      "acceptance_ids": [
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T30",
+      "family": "security",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-007",
+        "SDK-010"
+      ],
+      "acceptance_ids": [
+        "AC13",
+        "AC15"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T31",
+      "family": "packaging",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-003",
+        "SDK-008",
+        "SDK-012"
+      ],
+      "acceptance_ids": [
+        "AC17",
+        "AC19"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T32",
+      "family": "evidence",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-008",
+        "SDK-012"
+      ],
+      "acceptance_ids": [
+        "AC19",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T33",
+      "family": "release_policy",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-009",
+        "SDK-012"
+      ],
+      "acceptance_ids": [
+        "AC01",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T34",
+      "family": "release_policy",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-009",
+        "SDK-012"
+      ],
+      "acceptance_ids": [
+        "AC19",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T35",
+      "family": "e2e",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-008"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC08",
+        "AC15",
+        "AC16",
+        "AC17",
+        "AC18",
+        "AC19",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "VS001-T36",
+      "family": "reference",
+      "scope": "VS001",
+      "ticket_ids": [
+        "SDK-005"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T01",
+      "family": "quantitative",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-004",
+        "PKD-L1-005"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T02",
+      "family": "economics",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-006"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T03",
+      "family": "accounting",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-007"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08",
+        "AC16"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T04",
+      "family": "corporate",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-008"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T05",
+      "family": "equity",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-009"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T06",
+      "family": "fixed_income",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-010"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T07",
+      "family": "derivatives",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-011"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T08",
+      "family": "alternatives",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-012"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T09",
+      "family": "portfolio",
+      "scope": "L1",
+      "ticket_ids": [
+        "PKD-L1-013"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T10",
+      "family": "ethics",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-014",
+        "PKD-L2-018",
+        "PKD-L3-010"
+      ],
+      "acceptance_ids": [
+        "AC12",
+        "AC14",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T11",
+      "family": "regression",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-005"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08",
+        "AC09"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T12",
+      "family": "time_series",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-006"
+      ],
+      "acceptance_ids": [
+        "AC08",
+        "AC10"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T13",
+      "family": "ml_temporal",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-007",
+        "PKD-L2-017"
+      ],
+      "acceptance_ids": [
+        "AC10"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T14",
+      "family": "fx",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-008"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T15",
+      "family": "consolidation",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-009"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08",
+        "AC16"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T16",
+      "family": "corporate",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-010"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T17",
+      "family": "valuation",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-011"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T18",
+      "family": "curves",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-012"
+      ],
+      "acceptance_ids": [
+        "AC08",
+        "AC09"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T19",
+      "family": "credit",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-013"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08",
+        "AC09"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T20",
+      "family": "derivatives",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-014"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T21",
+      "family": "alternatives",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-015"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T22",
+      "family": "risk",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-016"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T23",
+      "family": "backtesting",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-017"
+      ],
+      "acceptance_ids": [
+        "AC08",
+        "AC10"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T24",
+      "family": "allocation",
+      "scope": "L3-core",
+      "ticket_ids": [
+        "PKD-L3-004",
+        "PKD-L3-005"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08",
+        "AC09"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T25",
+      "family": "performance",
+      "scope": "L3-core",
+      "ticket_ids": [
+        "PKD-L3-006"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T26",
+      "family": "alm",
+      "scope": "L3-core",
+      "ticket_ids": [
+        "PKD-L3-007"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T27",
+      "family": "hedging",
+      "scope": "L3-core",
+      "ticket_ids": [
+        "PKD-L3-008"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T28",
+      "family": "execution",
+      "scope": "L3-core",
+      "ticket_ids": [
+        "PKD-L3-009"
+      ],
+      "acceptance_ids": [
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T29",
+      "family": "active_portfolio",
+      "scope": "P01",
+      "ticket_ids": [
+        "PKD-L3-011"
+      ],
+      "acceptance_ids": [
+        "AC08",
+        "AC09"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T30",
+      "family": "ldi_credit",
+      "scope": "P01",
+      "ticket_ids": [
+        "PKD-L3-012"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T31",
+      "family": "waterfall",
+      "scope": "P02",
+      "ticket_ids": [
+        "PKD-L3-013"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T32",
+      "family": "private_assets",
+      "scope": "P02",
+      "ticket_ids": [
+        "PKD-L3-014"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T33",
+      "family": "wealth",
+      "scope": "P03",
+      "ticket_ids": [
+        "PKD-L3-015",
+        "PKD-L3-016"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC08"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T34",
+      "family": "pathways",
+      "scope": "L3",
+      "ticket_ids": [
+        "PKD-L3-003",
+        "SDK-011"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC11",
+        "AC15"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T35",
+      "family": "exam_blueprint",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-016",
+        "PKD-L2-019",
+        "SDK-011"
+      ],
+      "acceptance_ids": [
+        "AC12",
+        "AC13"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T36",
+      "family": "essay",
+      "scope": "L3",
+      "ticket_ids": [
+        "PKD-L3-017",
+        "SDK-011"
+      ],
+      "acceptance_ids": [
+        "AC14",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T37",
+      "family": "adaptive",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-017",
+        "PKD-L2-019"
+      ],
+      "acceptance_ids": [
+        "AC15",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T38",
+      "family": "database",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-015",
+        "PKD-L1-019",
+        "PKD-L3-019",
+        "SDK-010"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC15",
+        "AC16"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T39",
+      "family": "api_security",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-019",
+        "PKD-L2-019",
+        "PKD-L3-019",
+        "SDK-010",
+        "SDK-011"
+      ],
+      "acceptance_ids": [
+        "AC07",
+        "AC13",
+        "AC15"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T40",
+      "family": "notebooks",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L2-019",
+        "PKD-L3-018"
+      ],
+      "acceptance_ids": [
+        "AC08",
+        "AC18",
+        "AC19"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T41",
+      "family": "errata",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-018",
+        "SDK-013"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC16",
+        "AC19",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T42",
+      "family": "legacy",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-002",
+        "PKD-L2-002",
+        "PKD-L3-002"
+      ],
+      "acceptance_ids": [
+        "AC01",
+        "AC06",
+        "AC08",
+        "AC19"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T43",
+      "family": "release",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "PKD-L1-020",
+        "PKD-L2-020",
+        "PKD-L3-020",
+        "SDK-012",
+        "SDK-013"
+      ],
+      "acceptance_ids": [
+        "AC17",
+        "AC19",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T44",
+      "family": "source_governance",
+      "scope": "L1-L3",
+      "ticket_ids": [
+        "SDK-002",
+        "PKD-L1-001",
+        "PKD-L2-001",
+        "PKD-L3-001"
+      ],
+      "acceptance_ids": [
+        "AC01",
+        "AC20"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T45",
+      "family": "architecture",
+      "scope": "SDK",
+      "ticket_ids": [
+        "SDK-003",
+        "PKD-L1-003"
+      ],
+      "acceptance_ids": [
+        "AC03",
+        "AC17"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T46",
+      "family": "symbol_contract",
+      "scope": "L1-L2",
+      "ticket_ids": [
+        "SDK-004",
+        "PKD-L2-003"
+      ],
+      "acceptance_ids": [
+        "AC04",
+        "AC05",
+        "AC06"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T47",
+      "family": "curriculum_import",
+      "scope": "L2",
+      "ticket_ids": [
+        "PKD-L2-004"
+      ],
+      "acceptance_ids": [
+        "AC02",
+        "AC16"
+      ],
+      "status": "not_executed"
+    },
+    {
+      "id": "EXT-T48",
+      "family": "adr_review",
+      "scope": "SDK",
+      "ticket_ids": [
+        "SDK-001"
+      ],
+      "acceptance_ids": [
+        "AC04",
+        "AC20"
+      ],
+      "status": "not_executed"
+    }
+  ],
+  "adr_criteria": [
+    {
+      "id": "ADR-001-V01",
+      "adr_id": "ADR-001",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-001-V02",
+      "adr_id": "ADR-001",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-001-V03",
+      "adr_id": "ADR-001",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-002-V01",
+      "adr_id": "ADR-002",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-002-V02",
+      "adr_id": "ADR-002",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-002-V03",
+      "adr_id": "ADR-002",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-003-V01",
+      "adr_id": "ADR-003",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-003-V02",
+      "adr_id": "ADR-003",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-003-V03",
+      "adr_id": "ADR-003",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-004-V01",
+      "adr_id": "ADR-004",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-004-V02",
+      "adr_id": "ADR-004",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-004-V03",
+      "adr_id": "ADR-004",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-004-V04",
+      "adr_id": "ADR-004",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-004-V05",
+      "adr_id": "ADR-004",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-005-V01",
+      "adr_id": "ADR-005",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-005-V02",
+      "adr_id": "ADR-005",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-005-V03",
+      "adr_id": "ADR-005",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-006-V01",
+      "adr_id": "ADR-006",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-006-V02",
+      "adr_id": "ADR-006",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-006-V03",
+      "adr_id": "ADR-006",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-007-V01",
+      "adr_id": "ADR-007",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-007-V02",
+      "adr_id": "ADR-007",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-007-V03",
+      "adr_id": "ADR-007",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-008-V01",
+      "adr_id": "ADR-008",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-008-V02",
+      "adr_id": "ADR-008",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-008-V03",
+      "adr_id": "ADR-008",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-009-V01",
+      "adr_id": "ADR-009",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-009-V02",
+      "adr_id": "ADR-009",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-009-V03",
+      "adr_id": "ADR-009",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-010-V01",
+      "adr_id": "ADR-010",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-010-V02",
+      "adr_id": "ADR-010",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-010-V03",
+      "adr_id": "ADR-010",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-011-V01",
+      "adr_id": "ADR-011",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-011-V02",
+      "adr_id": "ADR-011",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-011-V03",
+      "adr_id": "ADR-011",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-012-V01",
+      "adr_id": "ADR-012",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-012-V02",
+      "adr_id": "ADR-012",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-012-V03",
+      "adr_id": "ADR-012",
+      "status": "not_executed"
+    },
+    {
+      "id": "ADR-012-V04",
+      "adr_id": "ADR-012",
+      "status": "not_executed"
+    }
+  ],
+  "note": "Scaffold smoke tests below are separate and do not close these cases."
+}

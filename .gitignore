@@ -1,0 +1,29 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+evidence/runs/
+
+.venv-build/
+dist-*/
+
+# macOS
+.DS_Store
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Restricted execution evidence
+/evidence/scaffold/
+/evidence/build/
+
+# Local private materials
+/private/

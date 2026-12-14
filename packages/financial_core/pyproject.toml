@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfa-journey-financial-core"
+version = "0.1.0"
+description = "CFA Journey experimental SDK scaffold: financial_core"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+financial_core = ["py.typed"]

@@ -1,0 +1,55 @@
+[
+  {
+    "distribution": "cfa-journey-financial-core",
+    "import": "financial_core",
+    "role": "Pure reusable mathematics and financial models",
+    "depends_on": []
+  },
+  {
+    "distribution": "cfa-journey-level1",
+    "import": "cfa_level1",
+    "role": "Edition-specific pedagogical adapters and domain capabilities",
+    "depends_on": [
+      "financial_core"
+    ]
+  },
+  {
+    "distribution": "cfa-journey-knowledge",
+    "import": "cfa_knowledge",
+    "role": "Registry, immutable manifests, graph and impact analysis",
+    "depends_on": []
+  },
+  {
+    "distribution": "cfa-journey-assessment",
+    "import": "cfa_assessment",
+    "role": "Item bank, blueprint, attempts, scoring and evidence",
+    "depends_on": [
+      "cfa_knowledge"
+    ]
+  },
+  {
+    "distribution": "cfa-journey-learning",
+    "import": "cfa_learning",
+    "role": "Diagnostic, planning, recall and remediation",
+    "depends_on": [
+      "cfa_knowledge",
+      "cfa_assessment"
+    ]
+  },
+  {
+    "distribution": "cfa-journey-level2",
+    "import": "cfa_level2",
+    "role": "Edition-specific advanced analysis, valuation and case adapters",
+    "depends_on": [
+      "financial_core"
+    ]
+  },
+  {
+    "distribution": "cfa-journey-level3",
+    "import": "cfa_level3",
+    "role": "Edition-specific decision, common core and pathway adapters",
+    "depends_on": [
+      "financial_core"
+    ]
+  }
+]

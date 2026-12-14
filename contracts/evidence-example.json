@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "VS001-EXAMPLE-NOT-RUN",
+  "scope_id": "VS001",
+  "track": "experimental",
+  "commit": null,
+  "artifact_sha256": null,
+  "source_snapshots": [],
+  "environment": null,
+  "test_runs": [],
+  "gate_decisions": [],
+  "artifacts": [],
+  "reviewer": null,
+  "release_allowed": false,
+  "mastery_attested": false
+}

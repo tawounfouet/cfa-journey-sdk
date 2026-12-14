@@ -1,0 +1,12 @@
+{
+  "id": "SYNTH-DEMO-001",
+  "revision": "r1",
+  "rights_status": "synthetic",
+  "nodes": [
+    {
+      "id": "SYNTH-01",
+      "label": "Fictional example"
+    }
+  ],
+  "release_allowed": false
+}

@@ -1,0 +1,10 @@
+# Proposed tools: not resolved or locked in this delivery.
+pytest
+hypothesis
+ruff
+mypy
+jsonschema
+nbformat
+nbclient
+ipykernel
+coverage

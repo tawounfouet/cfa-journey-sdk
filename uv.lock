@@ -1,0 +1,89 @@
+version = 1
+revision = 3
+requires-python = ">=3.12, <3.14"
+
+[manifest]
+members = [
+    "cfa-journey-assessment",
+    "cfa-journey-financial-core",
+    "cfa-journey-knowledge",
+    "cfa-journey-learning",
+    "cfa-journey-level1",
+    "cfa-journey-level2",
+    "cfa-journey-level3",
+    "cfa-journey-workspace",
+]
+
+[[package]]
+name = "cfa-journey-assessment"
+version = "0.1.0"
+source = { editable = "packages/cfa_assessment" }
+dependencies = [
+    { name = "cfa-journey-knowledge" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "cfa-journey-knowledge", editable = "packages/cfa_knowledge" }]
+
+[[package]]
+name = "cfa-journey-financial-core"
+version = "0.1.0"
+source = { editable = "packages/financial_core" }
+
+[[package]]
+name = "cfa-journey-knowledge"
+version = "0.1.0"
+source = { editable = "packages/cfa_knowledge" }
+
+[[package]]
+name = "cfa-journey-learning"
+version = "0.1.0"
+source = { editable = "packages/cfa_learning" }
+dependencies = [
+    { name = "cfa-journey-assessment" },
+    { name = "cfa-journey-knowledge" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "cfa-journey-assessment", editable = "packages/cfa_assessment" },
+    { name = "cfa-journey-knowledge", editable = "packages/cfa_knowledge" },
+]
+
+[[package]]
+name = "cfa-journey-level1"
+version = "0.1.0"
+source = { editable = "packages/cfa_level1" }
+dependencies = [
+    { name = "cfa-journey-financial-core" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "cfa-journey-financial-core", editable = "packages/financial_core" }]
+
+[[package]]
+name = "cfa-journey-level2"
+version = "0.1.0"
+source = { editable = "packages/cfa_level2" }
+dependencies = [
+    { name = "cfa-journey-financial-core" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "cfa-journey-financial-core", editable = "packages/financial_core" }]
+
+[[package]]
+name = "cfa-journey-level3"
+version = "0.1.0"
+source = { editable = "packages/cfa_level3" }
+dependencies = [
+    { name = "cfa-journey-financial-core" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "cfa-journey-financial-core", editable = "packages/financial_core" }]
+
+[[package]]
+name = "cfa-journey-workspace"
+version = "0.1.0"
+source = { virtual = "." }

@@ -1,0 +1,217 @@
+{
+  "historical_sources": {
+    "CFA_2027_UNIFIED_FINANCIAL_KNOWLEDGE_GRAPH.json": {
+      "sha256": "4ede4878ead01aece89bbb9c98f3d709d2a8e3bfd716f8601ab7474bcd6155c8",
+      "verified": true
+    },
+    "CFA_JOURNEY_ARTIFACT_REGISTRY.md": {
+      "sha256": "5b2741e1e15bff2fb540774e86dd00e0e317f56ba48436515a2886f069822840",
+      "verified": true
+    },
+    "CFA_JOURNEY_PROJECT_HISTORY.md": {
+      "sha256": "f333adde1d3c78b0db7a7a40382af16973f9afd575babdd51b59a7600fc9e329",
+      "verified": true
+    },
+    "CFA_LEARNING_AND_CERTIFICATION_ROADMAP_2027.md": {
+      "sha256": "919c90012ac7da43d1ffcabbffbd07914c69c7fb9fe4c4a902c9337b82f6cec9",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_CURRICULUM_MAP.md": {
+      "sha256": "231da3ea79dadae63f30a39bb076b54efb25ef5f33f8500d73c174a2d32f849c",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_ERRATA_REGISTER.json": {
+      "sha256": "fb5a20fe70f5d920c08596d67ab20071ac463adc40ba8f9c18c846cac4c7df5e",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_ERRATA_REGISTER.md": {
+      "sha256": "7f6bf8f64509b99d32b5a192850424fe228a2aa2ed8fd9c3650db2cf1c2ef32f",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_EXAM_SPECIFICATION.json": {
+      "sha256": "1a7189cb1e4689da87f470a6dc904999fabd696cf2414bae1e95be2f3a2b981e",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_EXAM_SPECIFICATION.md": {
+      "sha256": "902709f8e54338e2adf40d7f6da424f17b5031c28a3f82e92df5cc36a7115ccd",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_LEARNING_ROADMAP.json": {
+      "sha256": "1ddaa941792f55998f96eb96dff6f67f76e86c7caf7df0dbcf1aaeae13d6034b",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_LEARNING_ROADMAP.md": {
+      "sha256": "b4acbe6143c9b33b3b517379f0b2d35a665df880cb9b53dbcdd793abf3bbd390",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_LOS_REGISTRY.md": {
+      "sha256": "c7fb9906e47a70fd6ced8ed03f642ee17413945fb335069cf5e5fa39fcde1d29",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_PREREQUISITE_GRAPH.json": {
+      "sha256": "4b28bb6cf09a86a43880b7924a7552c40fb8e7997e7b2b841097bd59e6ce2819",
+      "verified": true
+    },
+    "CFA_LEVEL_III_2027_PREREQUISITE_GRAPH.md": {
+      "sha256": "14524e757487f4e64ab9610b4904f5e30a4fbd5ddac96eff250ab9036da3af20",
+      "verified": true
+    },
+    "CFA_LEVEL_III_PYTHON_PACKAGE_DESIGN.json": {
+      "sha256": "e2e39f0858d68974a7dfd597a08ad2ee93df2c61e3fb3b14be703796f1427da2",
+      "verified": true
+    },
+    "CFA_LEVEL_III_PYTHON_PACKAGE_DESIGN.md": {
+      "sha256": "4874553c3cd2e9613194a4141c3e601acfa3c14c3db7c23c333de2d9a1de2bad",
+      "verified": true
+    },
+    "CFA_LEVEL_III_PYTHON_PACKAGE_REFERENCE_CHECKS.py": {
+      "sha256": "8b7bea295b2ca3ff1739f0b474d805f4731048abf5d17a160e54c1a486777186",
+      "verified": true
+    },
+    "CFA_LEVEL_III_SYLLABUS_RECHERCHE_ANALYSE_2026-12-13.md": {
+      "sha256": "0486810cd6cdb25e9503af8e82ed3fbd1745668940fab48f51c53afdfa936f48",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_CURRICULUM_MAP.md": {
+      "sha256": "4d8630bd4e8bee9c00f71a0047659bf2bf9df0427fd0f9179df1ce3bee630b37",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_ERRATA_REGISTER.json": {
+      "sha256": "39ea731bc88b924dd2356f8eb8d9c470f8d717477897977bd499d62094d92eec",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_ERRATA_REGISTER.md": {
+      "sha256": "598be5e5c64d16af145a29c63474d56cc2ac667fb5510ead3c393dffe08eb67e",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_EXAM_SPECIFICATION.json": {
+      "sha256": "2c8f0ea44905c9b149e7535396757e640e03b84591bcee0bde0755238ff08376",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_EXAM_SPECIFICATION.md": {
+      "sha256": "8163cc8e801b585cfebeca7a18486e29e4b122cdacb562dbfc3be1b7c7095f48",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_LEARNING_ROADMAP.json": {
+      "sha256": "934187cd0039240a162a69f3dbf7027be57cf4d663ecb5a715ca3ef0a872b354",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_LEARNING_ROADMAP.md": {
+      "sha256": "84636f94e03d227fd75756214ff71500e10a7ea9ac695224a4e6d346e8b78ad4",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_LOS_REGISTRY.md": {
+      "sha256": "8c8d39a3dafe19508ea100400a319d60179757cc8c31f8f1f005aece8343303e",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_PREREQUISITE_GRAPH.json": {
+      "sha256": "6d93f84d1e4fac46b7ad94619599ed1282b4934f5f4ddfef15f9bd6f5572be65",
+      "verified": true
+    },
+    "CFA_LEVEL_II_2027_PREREQUISITE_GRAPH.md": {
+      "sha256": "ab1f4f2b10a629f94d336473094d8ed8e5cc5eccadb94dcfd6e481fdb125e143",
+      "verified": true
+    },
+    "CFA_LEVEL_II_PYTHON_PACKAGE_DESIGN.json": {
+      "sha256": "61f922aaefeac791c29a212e0867dc88698afb18fedfcb351e3c7f9d778a46a1",
+      "verified": true
+    },
+    "CFA_LEVEL_II_PYTHON_PACKAGE_DESIGN.md": {
+      "sha256": "b0b2c02f9411455d317deaf152daeba8658232e87fc233c5b3620317b10e6f0b",
+      "verified": true
+    },
+    "CFA_LEVEL_II_PYTHON_PACKAGE_REFERENCE_CHECKS.py": {
+      "sha256": "ccc22cafc10412eaedcda1d75e15c478a2c6c91527bb4eeadd208d5a28149a50",
+      "verified": true
+    },
+    "CFA_LEVEL_II_SYLLABUS_RECHERCHE_ANALYSE_2026-12-13.md": {
+      "sha256": "3eff9413cc9a023251cbf6bce63b91044324bf8df0d23893ae455329918f7aeb",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_CURRICULUM_MAP.md": {
+      "sha256": "d8c9d0ab181e4ea361373dd0c93a3128b42c40c4800de3aabdca491c41264b00",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_ERRATA_REGISTER.json": {
+      "sha256": "0c5f8bc6d3eed0d9c48e35109010c0d7609be84a05bce8a020bf0c7baaddfa51",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_ERRATA_REGISTER.md": {
+      "sha256": "05103b1b87021c2a7946b598f7ec869692bcadd3ec7ef58b276b46005fffe869",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_EXAM_SPECIFICATION.json": {
+      "sha256": "0c2ab36e9af4141a3168c50763be602dfe034c5c060ec54b98f7b95639179d84",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_EXAM_SPECIFICATION.md": {
+      "sha256": "600dbb0399fa187607f85f89f491cfa694ca1d9691b75b16406de976866b10e7",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_LEARNING_ROADMAP.json": {
+      "sha256": "470f2366e77befabcdbec4b684125075700b4bffe45eade2b890afc51957135e",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_LEARNING_ROADMAP.md": {
+      "sha256": "d05e8bab49f546f8e2ebb2a735a4143a2e84e8143d3c47ec700701eadf90c0e6",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_LOS_REGISTRY.md": {
+      "sha256": "ddfd9434b1c13042cc2563b01c8207737241bf83dab8d23e3906ffcb30bfc4a4",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_PREREQUISITE_GRAPH.json": {
+      "sha256": "31260e89c6a3f0db54bd88aff93670d2af6aa1eb87ed19f31faabc9dbe01ab1b",
+      "verified": true
+    },
+    "CFA_LEVEL_I_2027_PREREQUISITE_GRAPH.md": {
+      "sha256": "ad41ca9f455e5fbcc51c814d7a0d43b1ce02afcd7c61d4b14f10ffcbc78bade9",
+      "verified": true
+    },
+    "CFA_LEVEL_I_PYTHON_PACKAGE_DESIGN.json": {
+      "sha256": "1777b37184cb50818ec00c1f64ced60ad90e16b833481318de5855200a8241ec",
+      "verified": true
+    },
+    "CFA_LEVEL_I_PYTHON_PACKAGE_DESIGN.md": {
+      "sha256": "01d8c73a8e3e8d129fa58960ca62673570fa817c1c22b0dc38e7c34e6b1ae38c",
+      "verified": true
+    },
+    "CFA_LEVEL_I_SYLLABUS_RECHERCHE_ANALYSE_2026-12-13.md": {
+      "sha256": "1bf28387fa6fba3b36b65cd5c9b603dc340ce8550e4432d3ef9221f75db8b8a0",
+      "verified": true
+    },
+    "CFA_JOURNEY_FINANCIAL_PYTHON_SDK_MASTER_DESIGN.md": {
+      "sha256": "fcfa6d98eb31f4b23447132276c63a953c381271824668af556603f689885b86",
+      "verified": true
+    },
+    "CFA_JOURNEY_FINANCIAL_PYTHON_SDK_MASTER_DESIGN.json": {
+      "sha256": "efb949903c8c7eb71fb150ece230f9436533e9edf3216d5a7d49fbe2155095ed",
+      "verified": true
+    },
+    "CFA_JOURNEY_SDK_IMPLEMENTATION_ROADMAP.md": {
+      "sha256": "dd9f1cdb0ec413434fad5f635e951bf11abcaa4b1bf0a7ea3f2b7bec8029d7ca",
+      "verified": true
+    },
+    "CFA_JOURNEY_SDK_IMPLEMENTATION_ROADMAP.json": {
+      "sha256": "f0a6f6235ca0d6fd12857181e446b8e45c8afb186de80fe0db5bbfff31b51402",
+      "verified": true
+    },
+    "CFA_JOURNEY_SDK_ARCHITECTURE_DECISION_RECORD.md": {
+      "sha256": "3bfe5706c2b34a6620e67fa01216595ac3d67c771107285882bb8f418da9b485",
+      "verified": true
+    },
+    "CFA_JOURNEY_SDK_ARCHITECTURE_DECISION_RECORD.json": {
+      "sha256": "ae4cfe199f9a66de8d1dc29155a26110d6a2b839f1635517cf83bd92d697e2dd",
+      "verified": true
+    }
+  },
+  "additional_sources": {
+    "CFA_JOURNEY_SDK_TESTING_STRATEGY.md": "a50ba778ae8eac241eed96747d90b6d17683be2416286136130adde73b63a6e0",
+    "CFA_JOURNEY_SDK_TESTING_STRATEGY.json": "ecf3b214392f33713d6a8f0a5942fa074ff02039e81266936be9beba28328126",
+    "CFA_JOURNEY_SDK_TESTING_STRATEGY_EVIDENCE_MANIFEST.schema.json": "85ebf6d83d47ebb9386648f50f9525df4612a3886235d1ebfe27affe105b77f2",
+    "CFA_LEVEL_I_PYTHON_PACKAGE_REFERENCE_CHECKS.py": "1762738c251f9b4666e6fa58a33cb26f612df134ff8d813557c29385d1bdc1c8",
+    "CFA_LEVEL_II_PYTHON_PACKAGE_REFERENCE_CHECKS.py": "ccc22cafc10412eaedcda1d75e15c478a2c6c91527bb4eeadd208d5a28149a50",
+    "CFA_LEVEL_III_PYTHON_PACKAGE_REFERENCE_CHECKS.py": "8b7bea295b2ca3ff1739f0b474d805f4731048abf5d17a160e54c1a486777186"
+  },
+  "note": "Hashes verified in authoring environment; original sources not bundled except evidence schema and synthetic numerical scripts. Rights and official sources not qualified."
+}
